@@ -1,6 +1,6 @@
-"""MINI PROJECT NO 1. (GAME)"""
+###MINI PROJECT NO 1. (GAME)
 
-"""NUMBER GUESING GAME """
+###NUMBER GUESING GAME###
 
 # import random
 
@@ -25,7 +25,7 @@
 #     print("----GAME OVER----")
 
 
-"""MINI PROJECT NO 2.  RANDOM PASSWORD GENERATOR"""
+###MINI PROJECT NO 2.  RANDOM PASSWORD GENERATOR###
 # import random
 # import string
 # pass_len = 12
@@ -36,7 +36,7 @@
 #     password += random.choice(charvalues)
 # print("Your password is => ",password)
 
-"""MINI PROJECT NO.02 MAD LIBS GAME"""
+###MINI PROJECT NO.02 MAD LIBS GAME###
 # def mad_libs():
 #     print("LET'S PLAY MAD LIBS:")
 #     noun = input("Enter a noun : ")
@@ -53,7 +53,7 @@
 # b[0] = 10
 # print(a)
 
-"""TIC TAC TOE GAME"""
+###TIC TAC TOE GAME###
 
 # def print_board(board):
 #     print("\n")
@@ -111,38 +111,6 @@
 
 # play_game()
 
-"""COLOURED OUTPUT IN PYTHON"""
-
-# from colorama import Fore
-# print(Fore.BLUE ,"HELLO!",end = " ")
-# print(Fore.RED ,"MY",end = " ")
-# print(Fore.GREEN ,"NAME",end = " ")
-# print(Fore.YELLOW ,"IS",end = " ")
-# print(Fore.CYAN ,"CHANDAN",end = " ")
-# print(Fore.LIGHTMAGENTA_EX ,"BISHT",end = " ")
-
-"""Squar root of a number"""
-# import math as m
-# n = int(input("Enter the number: "))
-# print(f"Square of {n} is",m.sqrt(n))
-
-"""Generate a random number in a given range"""
-# import random 
-# n = random.randint(1,10)
-# print(n)
-
-"""Print all the prime numbers in the given interval"""
-
-# lower = int(input("Enter the lower range: "))
-# upper = int(input("Enter the upper range: "))
-
-# for num in range(lower,upper+1):
-#     if(num>1):
-#         for i in range(2,num):
-#             if num%i==0:
-#                 break
-#         else:
-#             print(num)
 
 
 
