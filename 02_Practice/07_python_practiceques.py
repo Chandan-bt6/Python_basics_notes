@@ -1,9 +1,9 @@
-"""ADD TWO NUMBERS"""
+###ADD TWO NUMBERS
 # a = int(input("Enter first number: "))
 # b = int(input("Enter second number: "))
 # print(a+b)
 
-"""FIND MAXIMUM NUMBER AMONG FIVE"""
+###FIND MAXIMUM NUMBER AMONG FIVE
 # a = 43
 # b = 200
 # c = 360
@@ -15,7 +15,7 @@
 # else:
 #     print(c,"is maximum")
 
-"""FACTORIAL"""
+### FACTORIAL
 # n = int(input("Enter any number: "))
 # sum = 1
 # for i in range(1,n+1):
@@ -23,13 +23,13 @@
 #     n += 1
 # print(sum)
 
-"""CHECK RECURSION LIMIT """
+### CHECK RECURSION LIMIT
 # import sys
 # sys.setrecursionlimit(800)
 # a = sys.getrecursionlimit()
 # print(a)
 
-"""SIMPLE EXAMPLE OF RECURSION """
+###SIMPLE EXAMPLE OF RECURSION 
 # import sys
 # sys.setrecursionlimit(50)             # WE HAVE SET RECURSION LIMIT UPTO 50
 # i = 1
@@ -40,7 +40,7 @@
 #     demo()                            # HERE THE FUNCTION IS CALLING ITSELF(RECURSION)
 # demo()
 
-"""PRINT NUMS 1 TO 10 USING RECURSION"""
+###PRINT NUMS 1 TO 10 USING RECURSION
 # n = int(input("Enter the number:"))
 # def rec(n):
 #    print(n ,end = "")
@@ -49,7 +49,7 @@
 #    rec(n-1)
 # rec(n)
 
-"""PRINT YOUR NAME USING RECURSION 10 times """
+###PRINT YOUR NAME USING RECURSION 10 times
 # n = input("YOUR NAME : ")
 # i = 1
 # def name(i):
@@ -60,14 +60,14 @@
 # name(i)
     
         
-"""PATTERN """
+### PATTERN 
 # n = int(input("Enter the rows: "))
 # for i in range(1,n+1):
 #    for k in range(i,n+1):
 #       print("*",end=" ")
 #    print("\n")
 
-"""A simple Python3 code check for even or odd"""
+### A simple Python3 code check for even or odd
 
 
 # whether given floating
@@ -118,44 +118,44 @@
 # # This code is contributed
 # # by Nikita Tiwari.
 
-"""Reverse the string"""
+###Reverse the string
 # str = "Hello"
 # print(str[::-1])
 
-"""Check for palindrome"""
+###Check for palindrome
 # def is_palindrome(s):
 #     return s == s[::-1]
 # print(is_palindrome("naman"))       # True
 # print(is_palindrome("naveen"))      # False
 
-"""Count word frequency in a list"""
+###Count word frequency in a list
 # from collections import Counter
 # words = ["APPLE","BANANA"]
 # print(Counter(words))
 
-"""Swap two variables"""
+###Swap two variables
 # a = 10
 # b = 11
 # print(a,b)
 # a,b = b,a 
 # print(a,b)
 
-"""Check if number is prime"""
+###Check if number is prime
 # def prime(n):
 #     return n>1 and all(n%i!=0 for i in range(2,int(n**0.5)+1))
 # print(prime(20))
 
-"""Count vowels in a string"""
+###Count vowels in a string
 # s = "cHaNdAn bIsHt"
 # count = sum(1 for i in s.lower() if i in "aeiou")
 # print(count)
 
-"""Flatten a nested list"""
+###Flatten a nested list
 # from itertools import chain
 # nsted_list = [[1,2],[3,4]]
 # print(list(chain.from_iterable(nsted_list)))
 
-"""Fibbonacci sequence using iteration"""
+### Fibbonacci sequence using iteration
 # n = int(input("Enter any number: "))
 # def fibbonacci(n):
 #     a,b = 0,1
@@ -164,7 +164,7 @@
 #         a,b = b,a+b
 # fibbonacci(n)
 
-"""Check if string is palindrome"""
+###Check if string is palindrome
 def palindrome(s):
     return s == s[::-1]
 s = "ahna"
